@@ -4,7 +4,7 @@
 
 # Filament Tabler Icons
 
-A [Tabler Icons](https://tabler.io/icons) set for [Filament Icons](https://github.com/filafly/filament-icons). Register one plugin and every icon in Filament's own UI (sidebar, tables, forms, actions, notifications, the rich editor toolbar, multi-factor auth and the rest) switches to Tabler Icons, in outline or filled style. All 6,275 Tabler icons are also available as an enum for your own resources.
+A [Tabler Icons](https://tabler.io/icons) set for [Filament Icons](https://github.com/filafly/filament-icons). Register one plugin and every icon in Filament's own UI (sidebar, tables, forms, actions, notifications, the rich editor toolbar, multi-factor auth and the rest) switches to Tabler Icons, in outline or filled style. All 6,935 Tabler icons are also available as an enum for your own resources.
 
 Works with Filament 4 and 5.
 
@@ -46,7 +46,7 @@ TablerIcons::make()->outline(); // (default)
 TablerIcons::make()->filled();
 ```
 
-Only icons that Tabler draws in both styles switch (116 of the 228 icons this pack maps). The editor toolbar icons, for example, have no filled version and stay the same.
+Only icons that Tabler draws in both styles switch (121 of the 228 icons this pack maps). The editor toolbar icons, for example, have no filled version and stay the same.
 
 ## Setting style for a subset of icons
 
