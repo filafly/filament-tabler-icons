@@ -46,7 +46,7 @@ TablerIcons::make()->outline(); // (default)
 TablerIcons::make()->filled();
 ```
 
-Only icons that Tabler draws in both styles switch (121 of the 228 icons this pack maps). The editor toolbar icons, for example, have no filled version and stay the same.
+Only icons that Tabler draws in both styles switch (121 of the 228 icons this pack maps). In the rich editor toolbar, the text-formatting icons (bold, italic, headings, alignment, undo and redo) and the buttons that add, delete, merge or split table rows, columns and cells have no filled version and stay outline. Bullet list, link, highlight, details, custom blocks, the table and grid buttons, the table and grid delete buttons, the header cell and header row toggles switch, as do the custom block edit and delete buttons and the close buttons in the editor's side panels.
 
 ## Setting style for a subset of icons
 
