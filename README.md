@@ -46,7 +46,7 @@ TablerIcons::make()->outline(); // (default)
 TablerIcons::make()->filled();
 ```
 
-Only icons that Tabler draws in both styles switch (121 of the 228 icons this pack maps). The editor toolbar icons, for example, have no filled version and stay the same.
+Only icons that Tabler draws in both styles switch (121 of the 228 icons this pack maps). Most editor toolbar icons (bold, italic, lists and the rest) have no filled version and stay outline; a few, such as highlight and the table icons, switch.
 
 ## Setting style for a subset of icons
 
